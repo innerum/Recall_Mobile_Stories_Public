@@ -1,0 +1,3 @@
+# Pack checksums cover exact bytes; disable Git line-ending normalization.
+packs/*.json -text
+manifest.json text eol=lf
