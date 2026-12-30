@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "starter",
+      "version": 1,
+      "path": "packs/starter-v1.json",
+      "sha256": "bccfff4a554e362340ab91771735b3490813e95c432640366abe710ab833498a"
+    }
+  ]
+}

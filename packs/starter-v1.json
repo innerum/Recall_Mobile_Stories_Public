@@ -1,0 +1,1573 @@
+[
+  {
+    "id": "s01",
+    "title": "The Lighthouse at Bell's Point",
+    "genre": "Mystery",
+    "minutes": 4,
+    "text": "On the first Friday of October, Mara Vale drove out to Bell's Point to return a borrowed toolbox. The road was empty except for a delivery truck and several gulls hopping around a discarded sandwich. At the end of the peninsula stood a lighthouse that had been automated for sixteen years. Its former keeper, Edwin Pike, lived in a cottage behind it, where his garden was slowly defeating the sea wind.\n\nEdwin had asked Mara to leave the toolbox beside the blue bench. When she arrived, however, a small brass key lay on the bench beside a note: \"If the lamp turns green, come upstairs.\" Mara read it twice. The lighthouse normally sent a white flash over the bay every twelve seconds. A green lamp would be an unusual sight.\n\nShe knocked at Edwin's cottage and heard a muffled voice from inside. His neighbor, Mrs. Chen, answered the door wearing gardening gloves. Edwin had gone to town for his grandson's birthday cake, she explained, and would be back after four. She offered Mara tea, but Mara declined. She had promised to collect groceries before the rain started.\n\nAs she turned toward the car, a pale green flash rippled across the fog that was gathering offshore. Then came another. Mara stopped. The green light was not coming from the lantern at the top of the lighthouse at all. It came from a narrow window halfway up the tower, where an old observation room overlooked the sheltered harbor.\n\nShe used the brass key to unlock a side door. Inside, the iron staircase smelled of salt and cold rain. On the second landing, a battered yellow umbrella hung from a hook. Beyond it, a wooden door stood open. A young man with curly hair was crouched beside a telescope, adjusting a green reading lamp that had fallen sideways and was shining through the window.\n\nHe looked up, startled. His name was Noah Pike, Edwin's grandson. He had been studying the migratory birds that gathered near the point, and his grandfather had arranged the note as a way of recruiting Mara. Noah had discovered a tin box wedged behind a shelf but could not get it open. He was hoping her toolbox contained a small screwdriver. The box had no obvious lock, only a screw at each corner.\n\nThe lid lifted with a reluctant squeak. Inside was a stack of postcards tied with red ribbon. One showed the lighthouse during a terrible storm in 1968; its edges were softened by decades of handling. Another, addressed to Edwin in handwriting neither of them recognized, included a sketch of a small boat named Jubilee.\n\nNoah took a photograph of the postcards, then carefully returned them to the box. He wanted Edwin to see them first. Mara found herself smiling at his restraint. A sudden gust shook the window and sent several sheets of bird observations skidding across the floor.\n\nEdwin arrived before they finished collecting them, carrying a lemon cake in a cardboard box. He stared at the postcards for a long moment. Jubilee, he explained, had belonged to his older sister. She had left the tin at the lighthouse before moving overseas, and he had never found it.\n\nThe rain finally began, rattling against the glass. Edwin cut three generous pieces of cake and insisted that Mara take a fourth home. She left later than she had planned, her grocery list forgotten, with the empty toolbox on the passenger seat and the feeling that she had delivered something far more important than a set of tools.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What was Mara returning to Edwin?",
+          "answer": "A toolbox",
+          "hint": "She had borrowed something useful for repairs.",
+          "choices": [
+            "A book",
+            "A lantern",
+            "A telescope",
+            "A toolbox"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Where had Edwin asked Mara to leave it?",
+          "answer": "Beside the blue bench",
+          "hint": "Think of the cottage's outdoor furniture.",
+          "choices": [
+            "Beside the blue bench",
+            "By the iron staircase",
+            "On the kitchen table",
+            "Near the side door"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the unexpected lamp?",
+          "answer": "green",
+          "hint": "It was an unusual color for the lighthouse.",
+          "aliases": [
+            "green"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who was studying migratory birds?",
+          "answer": "Noah Pike",
+          "hint": "He was related to the retired keeper.",
+          "choices": [
+            "Mara Vale",
+            "Edwin Pike",
+            "Mrs. Chen",
+            "Noah Pike"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was tied with red ribbon?",
+          "answer": "A stack of postcards",
+          "hint": "The tin held paper keepsakes.",
+          "choices": [
+            "Bird observations",
+            "A set of maps",
+            "A stack of postcards",
+            "A bundle of keys"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What tool opened the tin box?",
+          "answer": "screwdriver",
+          "hint": "There was a fastener at each corner.",
+          "aliases": [
+            "screwdriver",
+            "small screwdriver"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What did Edwin bring back from town?",
+          "answer": "A cake",
+          "hint": "He was preparing for a birthday.",
+          "choices": [
+            "A bouquet",
+            "A bag of groceries",
+            "A new telescope",
+            "A cake"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was the name of Edwin's sister's boat?",
+          "answer": "Jubilee",
+          "hint": "It appeared in a sketch on a postcard.",
+          "choices": [
+            "Seabird",
+            "Meridian",
+            "Jubilee",
+            "Liberty"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the umbrella on the landing?",
+          "answer": "yellow",
+          "hint": "It was a bright color against the iron staircase.",
+          "aliases": [
+            "yellow"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s02",
+    "title": "The Last Table at Number Nine",
+    "genre": "Contemporary fiction",
+    "minutes": 4,
+    "text": "Daniel had spent seven years designing restaurant kitchens, but the smallest dining room in the city made him more nervous than any building site. Number Nine, a bistro tucked between a locksmith and a florist, had belonged to his aunt Rosa. She was retiring on Sunday, and Daniel had volunteered to help with her final dinner service. His cousin Elena had insisted that he arrive wearing comfortable shoes. He had ignored that advice and regretted it within twenty minutes.\n\nRosa usually wore an apron printed with tiny cherries. That afternoon she had exchanged it for a plain navy apron, which Daniel suspected meant she was taking the evening more seriously than usual. She directed him to place a small vase holding a single white carnation on each table. The restaurant had eight tables, plus one near the front window that had been reserved for a guest simply listed as \"Mr. Finch.\"\n\nAt six, the room filled with familiar faces. A teacher who always ordered soup brought a homemade jar of plum jam. Two former waiters appeared with a framed photograph of the restaurant on opening day. Daniel spent most of the first hour carrying bread baskets and trying not to bump the narrow doorway with his elbow.\n\nThe promised guest at table nine did not arrive. By seven thirty, Elena suggested giving the table to a couple waiting outside. Rosa shook her head. \"Leave it until eight,\" she said. Daniel noticed that Rosa had set the table herself and placed a folded, cream-colored menu beside the silverware instead of the new printed menu being used everywhere else.\n\nAt five minutes before eight, the front door opened. A tall woman in a brown coat entered, holding a green envelope. She introduced herself as Julia Finch. Her father, Thomas, had been one of Rosa's earliest customers. He had passed away in the spring, and Julia had found his letter while sorting through his desk. Thomas had requested one last reservation at Number Nine, not knowing whether he would be able to keep it.\n\nRosa sat across from Julia, ignoring the busy dining room for the first time that evening. She opened the envelope. Inside was a handwritten recipe for rosemary biscuits, along with a note thanking Rosa for letting Thomas eat on credit when his small printing business nearly failed. Rosa laughed, then cried a little. She remembered that winter clearly. Thomas had eventually repaid every cent, although she had long ago stopped keeping track.\n\nDaniel moved the couple waiting outside to a newly cleared table and returned to the kitchen. Elena had already started a batch of biscuits using the recipe, improvising quantities from Thomas's handwritten instructions. They emerged from the oven uneven but wonderfully fragrant.\n\nJulia stayed until closing. She ordered the mushroom risotto and shared the biscuits with Rosa. When Daniel finally took off his shoes in the empty dining room, he found a handwritten message from Julia tucked beneath the carnation at table nine: \"Thank you for remembering him.\"\n\nRosa switched off the lights one by one, leaving the window lamp glowing until they reached the door. She handed Daniel the old menu from table nine. He realized that retiring did not mean the restaurant had failed. It meant a particular place had done its work well enough that people would carry it with them long after its doors closed.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why was Rosa holding her final dinner service?",
+          "answer": "She was retiring",
+          "hint": "She was choosing to end her working career.",
+          "choices": [
+            "The restaurant was flooding",
+            "She was moving to a larger kitchen",
+            "She was retiring",
+            "The lease had expired"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What business stood beside the bistro along with a florist?",
+          "answer": "A locksmith",
+          "hint": "It was a shop that worked with doors and locks.",
+          "choices": [
+            "A bookstore",
+            "A locksmith",
+            "A bakery",
+            "A tailor"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "Which flower was placed on each table?",
+          "answer": "carnation",
+          "hint": "Think of the single white bloom in each vase.",
+          "aliases": [
+            "carnation",
+            "white carnation",
+            "carnations"
+          ],
+          "exact": false
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who arrived to keep Thomas Finch's reservation?",
+          "answer": "His daughter Julia",
+          "hint": "A member of his family brought his letter.",
+          "choices": [
+            "His daughter Julia",
+            "His brother",
+            "His neighbor",
+            "His former employee"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was unusual about the menu at table nine?",
+          "answer": "It was an older folded menu",
+          "hint": "Rosa used something different for the special reservation.",
+          "choices": [
+            "It was written on a chalkboard",
+            "It was missing prices",
+            "It was a children's menu",
+            "It was an older folded menu"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the envelope Julia carried?",
+          "answer": "green",
+          "hint": "It was not the brown of her coat or cream of the menu.",
+          "aliases": [
+            "green"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What recipe was enclosed in Thomas's letter?",
+          "answer": "Rosemary biscuits",
+          "hint": "It was something Elena could bake that night.",
+          "choices": [
+            "Lemon cake",
+            "Apple pie",
+            "Rosemary biscuits",
+            "Mushroom soup"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What had Thomas done for work?",
+          "answer": "He ran a printing business",
+          "hint": "He had struggled financially one winter.",
+          "choices": [
+            "He ran a printing business",
+            "He repaired locks",
+            "He taught school",
+            "He owned a florist"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What main dish did Julia order?",
+          "answer": "mushroom risotto",
+          "hint": "It was a rice dish rather than the biscuits.",
+          "aliases": [
+            "mushroom risotto",
+            "risotto"
+          ],
+          "exact": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "s03",
+    "title": "The Umbrella Experiment",
+    "genre": "Comedy",
+    "minutes": 4,
+    "text": "At eight o'clock on a Tuesday morning, Leon Marsh announced to his apartment building's group chat that he had solved the problem of disappearing umbrellas. He had purchased a used cabinet from an online marketplace, painted it bright orange, and installed it in the lobby. Anybody could borrow an umbrella, he explained, provided they returned one. He named the cabinet the Umbrella Exchange, despite his upstairs neighbor Priya's suggestion that \"Lost and Found, Eventually\" would be more accurate.\n\nLeon had started with six umbrellas. Two were black, one was striped, one had a curved wooden handle, one was covered in tiny ducks, and the last was a compact red umbrella that barely opened. He added a laminated instruction card, a notebook for tracking loans, and a jar of pencils.\n\nThe first day was sunny. The second day was windy. On Thursday, the forecast finally promised rain, and Leon waited in the lobby with a cup of coffee. He watched Mrs. Ortega borrow the duck umbrella before walking her terrier. She wrote her name carefully in the notebook, then asked if the terrier could borrow one too. Leon suspected she was joking but was not entirely sure.\n\nBy lunchtime, five umbrellas had gone. A mysterious seventh appeared: a huge purple golf umbrella with the words \"Henderson Dental\" printed across it. A note attached to the handle said, \"Please return before Monday.\" No one in the building had admitted owning it.\n\nOn Friday morning, Leon discovered that somebody had placed a pair of roller skates inside the cabinet. Beside them was a note asking to borrow a flashlight. Priya suggested that his experiment had evolved into a general exchange system. Leon insisted on maintaining its umbrella-specific mission and relocated the skates to the lost-and-found shelf.\n\nSaturday brought heavy rain. Leon had planned to meet his sister at a market, but his only personal umbrella was in the cabinet. He hurried downstairs, already late, to discover that the orange doors would not open. A loose screw had jammed the hinge. He called the building superintendent, Mr. Bell, who arrived carrying a screwdriver and wearing a raincoat decorated with tiny sailboats.\n\nWhen they finally pried the doors open, an avalanche of umbrellas fell forward. People had been returning them through a narrow gap without opening the cabinet properly. Eleven umbrellas spilled across the lobby floor, including the original red one, now missing its handle. The purple golf umbrella remained tucked neatly in the back.\n\nLeon felt a sudden rush of triumph. His exchange had accidentally increased the building's supply. Priya, who was watching from the elevator, congratulated him and handed him a handwritten sign: \"Please shut the door, but not like that.\"\n\nThe next morning, Leon rearranged the cabinet and added separate hooks. He kept an emergency umbrella in his own apartment, too. On Monday, a man from Henderson Dental knocked on the lobby door to reclaim the purple umbrella. He offered the building a free box of toothbrushes as thanks. Within forty minutes, somebody had put the toothbrushes in the cabinet.\n\nLeon stood in front of the growing collection, holding the instruction card in his hand. He considered revising it. Instead, he drew a small arrow pointing toward the new hooks and wrote, in capital letters, \"UMBRELLAS FIRST.\" Priya laughed so hard that she almost missed her bus.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What problem was Leon trying to solve?",
+          "answer": "Disappearing umbrellas",
+          "hint": "It involved people borrowing something on rainy days.",
+          "choices": [
+            "Lost keys",
+            "Broken elevators",
+            "Missing packages",
+            "Disappearing umbrellas"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What color was the cabinet?",
+          "answer": "Orange",
+          "hint": "It was a particularly bright lobby fixture.",
+          "choices": [
+            "Orange",
+            "Blue",
+            "Green",
+            "Yellow"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What animal decorated Mrs. Ortega's borrowed umbrella?",
+          "answer": "ducks",
+          "hint": "The pattern showed water-loving birds.",
+          "aliases": [
+            "ducks",
+            "duck",
+            "little ducks",
+            "tiny ducks"
+          ],
+          "exact": false
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What unexpected items appeared in the cabinet on Friday?",
+          "answer": "Roller skates",
+          "hint": "They did not belong in an umbrella exchange.",
+          "choices": [
+            "Bicycle helmets",
+            "Slippers",
+            "Books",
+            "Roller skates"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What business name was printed on the purple umbrella?",
+          "answer": "Henderson Dental",
+          "hint": "It was an advertisement for a dental office.",
+          "choices": [
+            "Marsh Dental",
+            "Bell Hardware",
+            "Henderson Dental",
+            "Ortega Dental"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What tool did Mr. Bell bring?",
+          "answer": "screwdriver",
+          "hint": "He needed to deal with the cabinet hinge.",
+          "aliases": [
+            "screwdriver",
+            "small screwdriver"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What caused the cabinet doors to jam?",
+          "answer": "A loose screw",
+          "hint": "The problem was mechanical, in a hinge.",
+          "choices": [
+            "A loose screw",
+            "A bent umbrella handle",
+            "A broken lock",
+            "A missing key"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What gift did the man from the dental office bring?",
+          "answer": "A box of toothbrushes",
+          "hint": "It was appropriate to his business.",
+          "choices": [
+            "A jar of pencils",
+            "A stack of coupons",
+            "A box of umbrellas",
+            "A box of toothbrushes"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "How many umbrellas spilled out when the cabinet opened?",
+          "answer": "11",
+          "hint": "The number was larger than Leon's original supply of six.",
+          "aliases": [
+            "11",
+            "eleven",
+            "11 umbrellas",
+            "eleven umbrellas"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s04",
+    "title": "The Orchard on the Hill",
+    "genre": "Historical fiction",
+    "minutes": 4,
+    "text": "In September of 1911, Clara Whitlock arrived at her uncle's orchard with a canvas suitcase and a notebook. She was twenty years old and hoped to become a newspaper reporter, but the local editor had told her that she needed a story worth printing. Her uncle Samuel had written to say that someone was stealing apples from his farm. Clara decided that investigating the theft might be a beginning, even if it was not the sort of adventure she had imagined.\n\nThe orchard covered the lower slope of a hill, with a narrow stream dividing the trees from a pasture. Samuel met her at the station in a wagon drawn by a horse named Pepper. He spoke about his missing apples with the same solemnity he reserved for unpaid bills and broken fence posts. Each morning, he said, a basket of ripe apples vanished from the shed, yet the lock remained intact.\n\nClara began by interviewing everyone who worked on the farm. Alice, the cook, said that she heard a whistle around half past five each morning. Frank, the farmhand, insisted that the foxes had been unusually bold, although Clara could not imagine a fox carrying away an entire basket of apples. Samuel's wife, Beatrice, said that a little boy named Peter crossed the stream each day on his way to school.\n\nThat evening Clara borrowed a wool blanket and hid behind a stack of empty barrels inside the shed. A small lantern hung from the ceiling, but she extinguished it before Samuel closed the door. For several hours, nothing happened. A mouse scurried past her shoes. She grew bored and briefly wondered whether the local editor would accept a story about a mouse stealing crumbs.\n\nJust before dawn, she heard the whistle that Alice had described. Light appeared along the bottom of the door. Clara watched as a narrow wooden panel beneath the window slid aside. A hand reached in, followed by a familiar face: Samuel's farmhand Frank. He lifted a basket of apples and slipped out.\n\nClara waited until he was halfway across the orchard before following. Frank walked to the stream, crossed on a flat stone, and continued toward an abandoned railway platform. Behind the platform stood a small open-sided shed, where six workers were repairing a section of track. Frank set the apples down beside their lunch tins.\n\nThe workers greeted him warmly. One explained that their supplier had been arriving late for nearly a week. Frank had been sharing fruit from the orchard so the men would have something to eat during their long morning shift. He had planned to ask Samuel's permission, but was afraid his employer would think he was wasting produce.\n\nClara returned to the farmhouse and told Samuel what she had found. Her uncle surprised her by laughing. Every September he donated unsold apples to a charity in town; he could hardly object to feeding hungry workers. He did ask Frank to repair the loose panel and to speak to him directly next time.\n\nClara wrote her first article that afternoon. She titled it \"The Basket Before Breakfast\" and sent it to the editor by post. Two weeks later, a letter arrived containing a printed copy and a payment of three dollars. She kept both in her notebook for years, as a reminder that a good story sometimes required listening longer than accusing.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What did Clara hope to become?",
+          "answer": "A newspaper reporter",
+          "hint": "She wanted to work with stories and an editor.",
+          "choices": [
+            "A farm manager",
+            "A railway engineer",
+            "A schoolteacher",
+            "A newspaper reporter"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What fruit was being taken from the shed?",
+          "answer": "Apples",
+          "hint": "The farm was described as an orchard.",
+          "choices": [
+            "Plums",
+            "Pears",
+            "Apples",
+            "Peaches"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What was Samuel's horse named?",
+          "answer": "Pepper",
+          "hint": "It was named after a common seasoning.",
+          "aliases": [
+            "Pepper"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who was actually taking the baskets?",
+          "answer": "Frank",
+          "hint": "He worked on the farm.",
+          "choices": [
+            "Frank",
+            "Alice",
+            "Peter",
+            "Beatrice"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Where did Clara hide while waiting?",
+          "answer": "Behind empty barrels",
+          "hint": "She was concealed inside the shed.",
+          "choices": [
+            "Under the wagon",
+            "Inside the pantry",
+            "Behind a tree",
+            "Behind empty barrels"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What sound announced the arrival of the visitor?",
+          "answer": "whistle",
+          "hint": "Alice heard it at roughly the same time each morning.",
+          "aliases": [
+            "whistle",
+            "whistling",
+            "a whistle"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who received the stolen fruit?",
+          "answer": "Railway repair workers",
+          "hint": "Frank walked to an abandoned platform.",
+          "choices": [
+            "Orchard customers",
+            "Traveling soldiers",
+            "Railway repair workers",
+            "Schoolchildren"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "How did Clara send the article to the editor?",
+          "answer": "By post",
+          "hint": "She could not email it in 1911.",
+          "choices": [
+            "By telegram",
+            "By train porter",
+            "In person",
+            "By post"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "How much was Clara paid for the article, in dollars?",
+          "answer": "3",
+          "hint": "It was a small but meaningful first payment.",
+          "aliases": [
+            "3",
+            "three",
+            "3 dollars",
+            "three dollars"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s05",
+    "title": "The Signal from Room 404",
+    "genre": "Science fiction",
+    "minutes": 4,
+    "text": "When the last guests left the Aurora Hotel, Linh Vu finally allowed herself to sit down. She worked the night shift, where the most dramatic events usually involved misplaced luggage or guests who could not remember their room numbers. On that particular Wednesday, the hotel had temporarily closed for a renovation. Linh was responsible for monitoring its empty corridors until the construction crew arrived in the morning.\n\nThe lobby clock showed 11:18 when the desk telephone rang. The extension on the small display read 404. Linh knew that the fourth floor had been stripped of its furniture, phones, and most of its electrical wiring. She answered anyway. A crackling voice said, \"Please find the silver compass,\" and the line clicked dead.\n\nRoom 404 stood on the east side of the building, directly across from a service elevator. Linh collected a flashlight from the desk drawer and rode the elevator up with a red emergency radio clipped to her belt. The carpet had been removed, so her footsteps echoed along the bare concrete corridor. A temporary sign marked the room with black marker.\n\nInside, a sheet of plastic covered the window. The only object in the room was a bucket of blue paint. Linh searched the floor, then examined the telephone socket, which was still connected to a bundle of wires. She heard a second voice, quieter than the first, saying, \"Look underneath.\"\n\nShe lifted the bucket and found a silver compass sitting on a folded yellow receipt. Its dial had no numbers, just four familiar directions and a curious fifth mark resembling a small star. When she touched the glass, the north needle turned toward the hotel door rather than the exterior wall.\n\nLinh carried the compass downstairs. In the lobby she noticed an unusual detail: the giant framed photograph behind the desk, which showed the hotel in 1932, now included a figure standing beside the revolving door wearing her own bright red uniform jacket. She checked the photograph on her phone. In the image she had taken the previous week, the figure was absent.\n\nThe compass vibrated and the desk telephone rang again. This time, the caller introduced himself as Arthur Bell, the hotel's first concierge. His voice sounded hurried. He explained that a scientific demonstration had been held at the Aurora in 1932, involving a prototype instrument designed to send signals across time. The equipment had accidentally captured fragments of the future, and the compass had somehow traveled with them.\n\nArthur asked Linh to place the compass inside a carved wooden box kept beneath the lobby clock. She found the box exactly where he described, but before closing the lid, she asked one question: did he know how his demonstration would be remembered? Arthur laughed. \"Probably as a rather expensive mistake.\"\n\nOnce the box closed, the lobby photograph returned to its original appearance. The compass stopped vibrating, and the telephone display went dark. Linh sat back down just as the clock moved to 11:19. Only one minute had passed.\n\nThe next morning, when the construction foreman arrived with a stack of permits, Linh asked him to leave the wooden box where it was. He looked puzzled but agreed. She went home with the photograph on her phone and a lesson: when one works at a hotel old enough to have seen nearly everything, even an unanswered telephone may have a very long history.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Where did Linh work?",
+          "answer": "A hotel",
+          "hint": "She was monitoring rooms and corridors.",
+          "choices": [
+            "A hospital",
+            "A hotel",
+            "A train station",
+            "A research laboratory"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Why was the building empty?",
+          "answer": "It was closed for renovation",
+          "hint": "Construction workers were due the next morning.",
+          "choices": [
+            "A power failure",
+            "A canceled conference",
+            "A holiday evacuation",
+            "It was closed for renovation"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What room number appeared on the desk phone?",
+          "answer": "404",
+          "hint": "It was on the fourth floor.",
+          "aliases": [
+            "404",
+            "room 404",
+            "four oh four"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What object was Linh asked to find?",
+          "answer": "A silver compass",
+          "hint": "It was an instrument for finding directions.",
+          "choices": [
+            "A radio",
+            "A gold watch",
+            "A key",
+            "A silver compass"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was covering the room's window?",
+          "answer": "A sheet of plastic",
+          "hint": "Think of a temporary construction covering.",
+          "choices": [
+            "A curtain",
+            "A sheet of plastic",
+            "A wooden panel",
+            "Newspaper"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the receipt beneath the compass?",
+          "answer": "yellow",
+          "hint": "It was not the blue of the paint or red of her radio.",
+          "aliases": [
+            "yellow"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who identified himself during the second desk call?",
+          "answer": "Arthur Bell",
+          "hint": "He was the first concierge.",
+          "choices": [
+            "The foreman",
+            "A guest from room 404",
+            "Arthur Bell",
+            "Linh's manager"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did the unusual fifth compass mark resemble?",
+          "answer": "A star",
+          "hint": "The normal four directions had one extra symbol.",
+          "choices": [
+            "A star",
+            "A spiral",
+            "A triangle",
+            "A crescent"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What item contained the compass at the end?",
+          "answer": "wooden box",
+          "hint": "It was carved and kept below the lobby clock.",
+          "aliases": [
+            "wooden box",
+            "box",
+            "carved wooden box",
+            "carved box"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s06",
+    "title": "A Seat on the Midnight Bus",
+    "genre": "Adventure",
+    "minutes": 4,
+    "text": "Nina arrived at the bus terminal in Port Mason with forty minutes to spare and one very inconvenient problem: her phone had died. The city was hosting a winter festival, and every charging socket in the terminal seemed to have attracted a miniature crowd. She had booked the midnight bus to Northbridge, where her friend Elise was waiting for her. She could remember the destination but not her assigned seat.\n\nAt the ticket counter, a clerk named Owen printed a replacement ticket and circled seat 14B. He warned her that snow had already closed one of the mountain roads, so the bus would take a longer route along the river. Nina bought a thermos of hot chocolate from the terminal café and took a seat near a man carrying an oversized violin case.\n\nThe man introduced himself as Victor, a retired music teacher. He was heading to Northbridge to visit his daughter, who was performing the following evening. Nina asked whether he played the violin. He laughed and explained that the case actually contained a dismantled wooden model of a sailing ship, which was a gift for his grandson.\n\nWhen the driver called passengers to board, Victor discovered that his bag was too large to fit in the overhead storage compartment. He entrusted it to the luggage hold, looking slightly worried. Nina gave him a folded scarf to cushion the case, and they climbed aboard. The bus smelled of damp coats and coffee.\n\nAbout an hour after departure, the driver stopped beside a small roadside shelter. A fallen tree blocked the alternative route. He explained that a maintenance crew was on its way, but the bus could wait there for a considerable time. The passengers groaned. Nina checked her dead phone again, as though its battery might have changed its mind.\n\nThen Victor tapped her shoulder. Through the window, he had noticed a yellow pickup truck parked near the shelter. A woman wearing a reflective vest stood beside it, attempting to secure a loose tarp. Nina offered to help. The woman introduced herself as Jo, a volunteer with the winter festival's emergency response team. The fallen tree had knocked down a utility line, and road crews had been instructed to wait until officials confirmed it was safe. Jo was setting up a warming station for stranded travelers.\n\nNina helped carry sealed blankets from the truck to the shelter. Victor passed around packets of crackers he had packed for his journey. The driver opened the luggage compartment and retrieved Victor's case. To everyone's amusement, the retired teacher assembled the model ship on a bench, positioning its tiny green sail and explaining the difference between a schooner and a cutter.\n\nA child who had been crying stopped to watch him. Several adults joined in. By the time Jo announced that the road crew had cleared the obstruction and the route was officially safe, people were discussing ship names and laughing about their interrupted plans.\n\nThe bus reached Northbridge at four in the morning. Elise was sound asleep in the terminal chairs, wearing a knitted purple hat. Nina handed her the now-empty thermos and told her she had made friends with a music teacher and a festival volunteer. Victor waved goodbye from the taxi rank, his rescued ship tucked under his arm. The journey had lasted twice as long as planned, but Nina decided she would remember it much longer than an ordinary bus ride.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why did Nina need a replacement printed ticket?",
+          "answer": "Her phone died",
+          "hint": "She could not access her digital ticket.",
+          "choices": [
+            "She had missed the previous bus",
+            "She booked the wrong destination",
+            "She had lost her suitcase",
+            "Her phone died"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Where was Nina traveling?",
+          "answer": "Northbridge",
+          "hint": "It was where her friend was waiting.",
+          "choices": [
+            "Aurora",
+            "Northbridge",
+            "Bell's Point",
+            "Port Mason"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What drink was in Nina's thermos?",
+          "answer": "hot chocolate",
+          "hint": "It was a warm, sweet drink from the terminal café.",
+          "aliases": [
+            "hot chocolate",
+            "cocoa",
+            "hot cocoa"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What was actually inside Victor's violin case?",
+          "answer": "A model sailing ship",
+          "hint": "It was a gift, not a musical instrument.",
+          "choices": [
+            "A winter coat",
+            "A violin",
+            "A painting",
+            "A model sailing ship"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What initially stopped the bus on the alternative route?",
+          "answer": "A fallen tree",
+          "hint": "It was blocking the road near a shelter.",
+          "choices": [
+            "A closed toll gate",
+            "A flat tire",
+            "A fallen tree",
+            "A frozen river"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the volunteer's pickup truck?",
+          "answer": "yellow",
+          "hint": "It was visible from the bus window.",
+          "aliases": [
+            "yellow"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What was Victor's former occupation?",
+          "answer": "Music teacher",
+          "hint": "His background made the case misleading.",
+          "choices": [
+            "Music teacher",
+            "Festival organizer",
+            "Carpenter",
+            "Bus driver"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was Jo establishing for travelers?",
+          "answer": "A warming station",
+          "hint": "She was responding to the winter disruption.",
+          "choices": [
+            "A concert stage",
+            "A ticket office",
+            "A food market",
+            "A warming station"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What seat number was on Nina's printed ticket?",
+          "answer": "14B",
+          "hint": "The clerk circled a number and letter.",
+          "aliases": [
+            "14B",
+            "14 b",
+            "seat 14b",
+            "fourteen b"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s07",
+    "title": "The Map in the Piano",
+    "genre": "Mystery",
+    "minutes": 4,
+    "text": "The piano had been sitting in a storage room at the community theater for twenty-three years. It was a heavy upright with chipped black paint and one stubborn key that made the sound of a startled duck. When Aria Bennett offered to organize the theater's annual sale, the director told her she could sell the piano for whatever someone would pay, provided the buyer took it away without damaging the floor.\n\nAria's first visitor on Saturday was a man named Felix who wore a gray cap and asked to play a few notes. He sat at the piano, played the opening of a simple melody, and stopped on the troublesome key. Instead of complaining, he leaned closer. \"There is something under here,\" he said. Using a small pocket mirror, he examined the underside of the keyboard.\n\nA pink ribbon was wrapped around a folded rectangle of paper wedged beneath the mechanism. Felix removed it gently. The paper was a hand-drawn map of the theater, with an X marked below a room labeled \"Wardrobe.\" Along the bottom was the phrase \"For opening night, if I forget.\" Aria recognized the handwriting of Nora, the theater's former stage manager, who had retired years before.\n\nThe wardrobe room held shelves of costumes, an old metal safe, and a pile of imitation swords from a production of a historical drama. Aria and Felix searched the shelves for nearly half an hour. They found an abandoned makeup kit, a box of wooden buttons, and a hat decorated with artificial grapes, but no hidden compartment.\n\nFelix pointed out that the plan showed wardrobe at a different level from the one they were standing on. They checked the building's original floor plan, posted beside the fire exit. In 1989, a small basement room had been sealed when the theater installed central heating. The old plan's wardrobe label might have referred to that room.\n\nAria called the director, Paul, for permission to investigate. He met them with a ring of keys and let them into a narrow storage passage behind the stage. Paul moved a freestanding shelf away from the access panel. Behind it was a wooden cabinet with a broken handle.\n\nInside, they found a pile of program booklets and a small glass jar containing seventeen ticket stubs. There was also a letter addressed to the theater's future director. Nora had collected opening-night tickets from the productions she worked on as a way of remembering the people involved. She had intended to make a scrapbook but never managed to finish it.\n\nThe discovery was especially moving to Paul. His mother had performed in one of those productions before he was born. He recognized her name on a program for a comedy called The Borrowed Hat. He decided to display the items in a glass case beside the lobby entrance instead of returning them to storage.\n\nFelix bought the piano for fifty dollars, although he refused to take it home. He donated the money and offered to repair the troublesome key. Aria wrote \"not for sale\" on a new label. The old piano's next performance would be at the theater's anniversary party, complete with a pianist, an audience, and, if Felix succeeded, no more startled ducks.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why was Aria organizing the theater sale?",
+          "answer": "To clear out and sell items",
+          "hint": "She had volunteered to help the annual event.",
+          "choices": [
+            "To clear out and sell items",
+            "To replace the theater director",
+            "To buy a piano",
+            "To cast a new play"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was found beneath the keyboard?",
+          "answer": "A hand-drawn map",
+          "hint": "Felix removed a folded piece of paper.",
+          "choices": [
+            "A handwritten song",
+            "A silver key",
+            "A hand-drawn map",
+            "A theater ticket"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the ribbon around the paper?",
+          "answer": "pink",
+          "hint": "It contrasted with the chipped black piano.",
+          "aliases": [
+            "pink"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who had written the mysterious note?",
+          "answer": "Nora",
+          "hint": "She had previously worked as stage manager.",
+          "choices": [
+            "Nora",
+            "Felix",
+            "Aria",
+            "Paul"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What costume item was decorated with artificial grapes?",
+          "answer": "A hat",
+          "hint": "It was something worn on the head.",
+          "choices": [
+            "A hat",
+            "A pair of shoes",
+            "A cape",
+            "A belt"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What room name appeared at the marked location on the map?",
+          "answer": "wardrobe",
+          "hint": "It referred to a room associated with costumes.",
+          "aliases": [
+            "wardrobe",
+            "wardrobe room",
+            "costume room"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What did Paul find especially meaningful among the programs?",
+          "answer": "His mother's name",
+          "hint": "A family member had performed there.",
+          "choices": [
+            "The theater's address",
+            "His mother's name",
+            "His own first review",
+            "Nora's signature"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Why did Felix pay for the piano but leave it there?",
+          "answer": "He donated the money and offered to repair it",
+          "hint": "He wanted the theater to keep using the instrument.",
+          "choices": [
+            "His home was too small",
+            "He could not arrange transport",
+            "He disliked the piano",
+            "He donated the money and offered to repair it"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "How many ticket stubs were in the glass jar?",
+          "answer": "17",
+          "hint": "Nora had collected opening-night tickets.",
+          "aliases": [
+            "17",
+            "seventeen",
+            "17 tickets",
+            "seventeen tickets"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s08",
+    "title": "The Garden Above the City",
+    "genre": "Contemporary fiction",
+    "minutes": 4,
+    "text": "Samir had lived on the ninth floor of the same apartment building for almost three years without ever visiting its roof. He assumed it contained nothing but ventilation equipment and a few abandoned folding chairs. On the morning he received a notice about a roof garden workday, he almost ignored it. His shift at the pharmacy had been exhausting, and he had been looking forward to doing absolutely nothing.\n\nHis neighbor Tessa knocked on his door just before ten. She was carrying a bag of soil and wearing a green bandanna. \"Come up for twenty minutes,\" she said. \"If you hate it, you can leave.\" Samir agreed, mostly because she was already halfway down the corridor by the time he finished answering.\n\nThe roof was larger than he expected. Several raised wooden beds stood along a brick wall, and a silver water tank sat near the door. In the center was a bench painted turquoise. An elderly resident named Mr. Alvarez was carefully dividing trays of seedlings among the beds. A chart taped to the water tank showed that residents had planted tomatoes, basil, lavender, and peppers.\n\nSamir was assigned a corner bed containing several struggling strawberry plants. The soil felt dry, and he discovered that its irrigation tube was kinked beneath a wooden board. After straightening the tube, he watched a series of small droplets appear. Tessa handed him a pair of orange gardening gloves and asked whether he had done much gardening before. He admitted that his only plant at home was a plastic fern.\n\nAround noon, someone brought sandwiches wrapped in brown paper. The residents rested on the bench and discussed their plans. Mr. Alvarez explained that the garden had begun three years earlier when his wife was recovering from surgery. She had missed tending plants in their former backyard, so neighbors built her a single raised bed. After she recovered, they built several more. His wife now lived with their daughter in another city, but she still photographed every new plant Mr. Alvarez sent her.\n\nSamir returned the next weekend voluntarily. He made a small sign for the strawberries and carefully set it at the front of their bed. He also learned the names of residents he had passed in the elevator for years. A teenager named Mei brought a homemade rain gauge. A woman from the fourth floor donated two pots of mint. One evening, somebody left a packet of sunflower seeds beside the toolbox.\n\nBy July, the strawberries had produced a modest harvest. There were only nine ripe berries, but Samir arranged them on a white plate and insisted that everyone taste one. He saved the smallest berry for himself, surprised at how much sweeter it tasted than the ones he usually bought at the supermarket.\n\nWhen Tessa announced that the building's rooftop access would close for a week for maintenance, Samir volunteered to water the plants before the closure. He found a watering schedule, checked the irrigation tubes, and made sure the tomato supports were secure. Then he stood near the turquoise bench and watched the city lights flicker on.\n\nHe had once thought of the roof as wasted space. Now he understood that it had become the one place in the building where no one ever seemed in a hurry to get somewhere else. The twenty minutes he had reluctantly agreed to had turned into a quiet part of his life he no longer wanted to miss.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Where was the community garden located?",
+          "answer": "On the apartment roof",
+          "hint": "Samir had never visited this part of the building.",
+          "choices": [
+            "Beside a pharmacy",
+            "On the apartment roof",
+            "In a public park",
+            "In the basement"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What crop was Samir assigned to tend?",
+          "answer": "Strawberries",
+          "hint": "The plants were struggling in a corner bed.",
+          "choices": [
+            "Peppers",
+            "Lavender",
+            "Strawberries",
+            "Tomatoes"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was Tessa's bandanna?",
+          "answer": "green",
+          "hint": "It was a color often associated with gardens.",
+          "aliases": [
+            "green"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What had caused the garden project to begin?",
+          "answer": "Mr. Alvarez's wife missed gardening while recovering",
+          "hint": "Neighbors wanted to give her a place to tend plants.",
+          "choices": [
+            "A roof leak",
+            "A city competition",
+            "Mr. Alvarez's wife missed gardening while recovering",
+            "A supermarket donation"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What was wrong with the irrigation tube?",
+          "answer": "It was kinked under a board",
+          "hint": "Straightening it restored droplets.",
+          "choices": [
+            "It was kinked under a board",
+            "It was frozen",
+            "It was disconnected from the tank",
+            "It was punctured"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What artificial plant did Samir have at home?",
+          "answer": "fern",
+          "hint": "His only plant was a plastic one.",
+          "aliases": [
+            "fern",
+            "plastic fern"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What instrument did Mei bring?",
+          "answer": "A rain gauge",
+          "hint": "It measured something that fell from the sky.",
+          "choices": [
+            "A rain gauge",
+            "A thermometer",
+            "A compass",
+            "A camera"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did a fourth-floor resident donate?",
+          "answer": "Two pots of mint",
+          "hint": "It was a fragrant herb.",
+          "choices": [
+            "Two pots of mint",
+            "A bag of soil",
+            "A watering can",
+            "Basil seedlings"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "How many ripe strawberries were harvested?",
+          "answer": "9",
+          "hint": "There was only a small handful to share.",
+          "aliases": [
+            "9",
+            "nine",
+            "nine strawberries",
+            "9 strawberries"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s09",
+    "title": "A Letter for the Moon",
+    "genre": "Science fiction",
+    "minutes": 4,
+    "text": "Every evening at the outpost, Kira watched Earth rise through the observation window. The sight was especially comforting on nights when she had been repairing equipment for twelve hours straight. She was midway through a six-month posting at Selene Station, a small research base on the Moon. Its sleeping quarters were cramped, its coffee weak, and its view impossible to complain about.\n\nOn the first day of an unusually quiet week, Kira received a parcel addressed to \"The person who is there.\" It had arrived with the supply shuttle along with replacement filters, medical equipment, and a crate of oranges. The shipping label listed a school in Anchorage as the sender. Inside was a notebook bound in blue cloth and a letter from a thirteen-year-old student named Amira.\n\nAmira explained that her class had been asked to write questions for astronauts. Most students asked about gravity or rockets, but she had asked whether looking at Earth from the Moon made home feel nearer or farther away. Her teacher liked the question enough to mail the notebook, with a request that the astronauts leave answers for one another before returning it to the school.\n\nKira read the letter aloud to her station colleague, Dr. Chen, while he adjusted a sensor inside a greenhouse chamber. He suggested sending a photograph of the Earth through the window. She thought that was a good idea, but wanted to include something more personal. She opened the notebook and found that its first page contained a pencil drawing of a small house with a red roof.\n\nBy that afternoon, several technical problems interrupted her plans. The greenhouse alarm sounded because a humidity sensor had failed. Kira spent two hours replacing a loose connector. Later, the communications officer, Mateo, asked her to help locate a missing calibration device. They eventually found it inside a drawer labeled \"spare cables.\" She returned to her cabin long after dinner, too tired to write.\n\nThe following morning, the crew gathered for breakfast. Mateo had placed the blue notebook beside a bowl of dried apricots. Everyone had contributed a short note. Dr. Chen described growing lettuce in the greenhouse. Mateo wrote about listening to recorded rainstorms when he missed the sound of weather. A technician named Vera mentioned her habit of keeping a smooth black stone from her hometown in her pocket.\n\nKira finally understood how to answer Amira's question. She wrote that when Earth appeared above the lunar horizon, she could imagine the approximately eight billion ordinary lives happening on it at once. From that distance, a familiar street, an old kitchen table, and a school playground were not visible. Yet they felt more real because she had to imagine them deliberately.\n\nThe crew took a photograph together, holding the notebook in front of the observation window. Kira tucked a small printed image into its back cover and sealed it in a padded envelope. The next supply shuttle would return it to Earth in two weeks.\n\nAs she watched Earth rise that evening, Kira wondered what Amira would think of the answers. She hoped the girl would see that the Moon was not merely the most distant location a person might imagine living on. It was also a place where people missed the same ordinary comforts, found ways to help one another, and wrote letters home.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Where was Kira posted?",
+          "answer": "A lunar research station",
+          "hint": "She watched Earth rise through a window.",
+          "choices": [
+            "A lunar research station",
+            "An Antarctic base",
+            "A submarine",
+            "An orbital city"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Who sent the notebook?",
+          "answer": "A student named Amira",
+          "hint": "The sender had a school assignment.",
+          "choices": [
+            "Dr. Chen",
+            "Mateo",
+            "Kira's sister",
+            "A student named Amira"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the notebook's cloth cover?",
+          "answer": "blue",
+          "hint": "It was carried back and forth across the station.",
+          "aliases": [
+            "blue"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What had failed in the greenhouse?",
+          "answer": "A humidity sensor",
+          "hint": "An alarm led Kira to a loose connector.",
+          "choices": [
+            "A lamp",
+            "A water tank",
+            "A heater",
+            "A humidity sensor"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did Amira draw on the first page?",
+          "answer": "A small house with a red roof",
+          "hint": "It was something associated with home.",
+          "choices": [
+            "The Moon",
+            "A rocket",
+            "A small house with a red roof",
+            "A school bus"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "Where was the school that sent the parcel?",
+          "answer": "Anchorage",
+          "hint": "The sending city was in Alaska.",
+          "aliases": [
+            "Anchorage",
+            "anchorage alaska"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What sound did Mateo listen to when he missed weather?",
+          "answer": "Recorded rainstorms",
+          "hint": "Sound recordings offered a reminder of Earth.",
+          "choices": [
+            "Ocean waves",
+            "A thunderous rocket launch",
+            "Birdsong",
+            "Recorded rainstorms"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Where was the missing calibration device found?",
+          "answer": "A drawer labeled spare cables",
+          "hint": "The label suggested electrical supplies.",
+          "choices": [
+            "Kira's cabin",
+            "A drawer labeled spare cables",
+            "The greenhouse",
+            "The observation window"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What small object did Vera keep in her pocket?",
+          "answer": "stone",
+          "hint": "It was smooth, black, and from her hometown.",
+          "aliases": [
+            "stone",
+            "black stone",
+            "smooth stone",
+            "rock",
+            "black rock"
+          ],
+          "exact": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "s10",
+    "title": "The Festival of Paper Boats",
+    "genre": "Adventure",
+    "minutes": 4,
+    "text": "The small town of Linden Crossing held its river festival every August, but this year a series of storms had postponed it until the first Saturday in September. Hazel Quinn returned home for the event after living away for five years. She had promised her younger brother Elliot that she would help him enter the paper boat contest, which was supposed to be a lighthearted competition until somebody in their family became involved.\n\nElliot greeted Hazel at the station carrying a cardboard tube of blueprints. He had designed a boat with a wide base and a narrow pointed bow. The official rules permitted paper, string, and a modest amount of environmentally friendly glue. Boats could be no longer than thirty centimeters, and competitors had to retrieve them after the race. Hazel suggested buying ordinary craft paper; Elliot insisted on using heavy cream-colored stationery because he believed it would retain its shape better.\n\nThey spent Friday evening working at the kitchen table. Elliot named the boat The Patient Pelican and painted a small orange triangle on its sail. Their mother, who remembered several disappointing paper boat competitions from their childhood, quietly placed a second sheet of stationery beside the scissors.\n\nOn Saturday morning, a brass band played near the riverbank while vendors sold honey cakes and lemonade. A temporary race course had been built inside a shallow, screened-off channel alongside the river. The water flowed through it gently, and a net at the far end caught every boat. The festival organizer, Mrs. Wren, greeted contestants beside a folding table covered with a purple tablecloth.\n\nElliot's first boat performed poorly in the practice run. Its bow dipped into the water and the sail flopped backward. Hazel noticed that the paint had softened one corner. Together, they reinforced the base using a thin strip of folded paper and moved the triangle sail slightly closer to the center.\n\nThe actual race began at noon. Six boats drifted forward from the starting gate. The Patient Pelican lagged behind a yellow boat called Firefly and a sleek red boat belonging to a local engineering student named Ben. Hazel and Elliot hurried beside the channel, cheering as though the tiny craft were racing across the Atlantic.\n\nA current near the middle of the course pushed Firefly against the side of the channel. Ben's boat moved past it, but its tall sail caught a small gust of wind and spun around. The Patient Pelican continued in its ungainly way, making little corrections as it went. It reached the net second, behind a simple boat made by an eight-year-old named Iris.\n\nElliot looked disappointed until Iris asked whether he would help her fix the folded edge of her winning boat. She wanted to display it on her bedroom shelf. Hazel took a photograph of the two competitors holding their boats together. Mrs. Wren awarded Elliot a green ribbon for second place and Iris a silver-colored cup.\n\nAs they walked home carrying honey cakes, Elliot said he already had ideas for next year's entry. Hazel laughingly pointed out that the boat's name had turned out to be accurate: patience had been its greatest advantage. Elliot put the ribbon in his pocket and handed her the boat. \"You can keep it,\" he said. \"But you're coming back next year.\" Hazel agreed before he finished the sentence.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What contest did Hazel help Elliot enter?",
+          "answer": "A paper boat race",
+          "hint": "The craft had to be retrieved from the water.",
+          "choices": [
+            "A baking contest",
+            "A rowing race",
+            "A paper boat race",
+            "A kite contest"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "When was the festival held after the storms?",
+          "answer": "The first Saturday in September",
+          "hint": "It normally took place in August.",
+          "choices": [
+            "The second Friday in October",
+            "The first Monday in August",
+            "The first Saturday in September",
+            "The last Sunday in July"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What was the name of Elliot's boat?",
+          "answer": "The Patient Pelican",
+          "hint": "Its name featured a bird and an admirable quality.",
+          "aliases": [
+            "The Patient Pelican",
+            "patient pelican"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why did the first practice run go poorly?",
+          "answer": "The bow dipped and the sail flopped",
+          "hint": "The original design had trouble staying upright.",
+          "choices": [
+            "The channel was dry",
+            "It was too long",
+            "The bow dipped and the sail flopped",
+            "The net broke"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What shape was painted on the sail?",
+          "answer": "A triangle",
+          "hint": "It was a simple orange geometric mark.",
+          "choices": [
+            "A circle",
+            "A triangle",
+            "A star",
+            "A square"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the organizer's tablecloth?",
+          "answer": "purple",
+          "hint": "It covered the table by the riverbank.",
+          "aliases": [
+            "purple"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Who won the race?",
+          "answer": "Iris",
+          "hint": "She was the youngest named competitor.",
+          "choices": [
+            "Ben",
+            "Elliot",
+            "Iris",
+            "Hazel"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did Elliot receive for second place?",
+          "answer": "A green ribbon",
+          "hint": "It was not the winner's cup.",
+          "choices": [
+            "A medal",
+            "A new boat",
+            "A trophy",
+            "A green ribbon"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What was the maximum boat length in centimeters?",
+          "answer": "30",
+          "hint": "The official rules limited how large a boat could be.",
+          "aliases": [
+            "30",
+            "thirty",
+            "30 cm",
+            "thirty centimeters"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s11",
+    "title": "The Watchmaker's Apprentice",
+    "genre": "Historical fiction",
+    "minutes": 4,
+    "text": "In the spring of 1936, a watchmaker named Anton Weber placed a small advertisement in the window of his shop: Apprentice wanted. Steady hands preferred. Most young people in the neighborhood walked past it without looking, but seventeen-year-old Elsie Grant read the notice three times before going inside. She had spent several months repairing broken toys for her younger siblings and wanted to find paid work with a similar satisfaction.\n\nAnton asked her to sit at a narrow desk beneath a lamp with a green glass shade. He placed a broken pocket watch in front of her along with a magnifying lens and several thin screwdrivers. Instead of asking her to fix it, he requested that she explain how she would begin. Elsie said she would take a photograph if she owned a camera, but since she did not, she would draw the position of each piece as she removed it.\n\nAnton hired her for a trial week.\n\nOn her first day, he showed her how to arrange tiny parts on a piece of white cloth so they could be retrieved easily. He was stern about keeping the bench clean and reminded her that patience was more important than speed. Elsie spent most of Tuesday sorting watch springs into small labeled envelopes. She did not find the work glamorous, but she enjoyed being trusted with so many delicate things.\n\nOn Wednesday afternoon, a man named Frederick Dale entered carrying a wooden box. Inside lay a silver pocket watch with an engraving of a sailing boat on its back. Frederick explained that the watch had belonged to his father. He was leaving for Canada in ten days and hoped to have it repaired before the ship departed.\n\nAnton examined the watch and discovered that one of its gears had been damaged. He ordered a replacement, but the supplier telephoned two days later to say the part was no longer available. Frederick returned to the shop looking disappointed. Elsie asked whether an old watch of the same design might contain a matching component.\n\nAnton led her to the back room, where several drawers were filled with mechanisms from watches beyond repair. They searched the drawers carefully. Elsie finally found a matching gear in a watch with a cracked enamel face. Its other components were corroded, but the gear itself appeared sound. Anton verified the fit under his magnifying lens and allowed her to install it while he supervised.\n\nWhen Elsie wound the repaired watch, its second hand moved smoothly around the dial. Anton listened for several minutes, adjusted the mechanism, and declared it ready. Frederick collected it the next morning. In addition to the repair fee, he gave Elsie a small packet of peppermint sweets and thanked her by name.\n\nAnton placed a new stool at her desk on Monday. He said that she could stay beyond the trial week, provided she continued drawing diagrams of unfamiliar mechanisms. Elsie accepted immediately. She spent her first wages buying a secondhand notebook with a red cover. On its opening page she drew Frederick's watch, including the tiny sailing boat engraved on its back.\n\nYears later, when Elsie opened her own workshop, the notebook still occupied a place beside her tools. Its pages contained dozens of careful drawings, measurements, and mistakes crossed out in pencil. Whenever an impatient customer arrived, she remembered Anton's instruction about patience, and she made sure that every apprentice who came to her shop heard it too.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What occupation did Elsie want to learn?",
+          "answer": "Watchmaking",
+          "hint": "The job involved repairing delicate timepieces.",
+          "choices": [
+            "Carpentry",
+            "Watchmaking",
+            "Tailoring",
+            "Photography"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did Anton ask Elsie to do during the interview?",
+          "answer": "Explain how she would begin repairing the watch",
+          "hint": "He wanted to understand her approach before she worked.",
+          "choices": [
+            "Repair it within ten minutes",
+            "Name every component",
+            "Explain how she would begin repairing the watch",
+            "Draw his shop"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was the lamp's glass shade?",
+          "answer": "green",
+          "hint": "It was above the narrow work desk.",
+          "aliases": [
+            "green"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why did Frederick want the watch repaired quickly?",
+          "answer": "He was leaving for Canada",
+          "hint": "He hoped to take it on his upcoming journey.",
+          "choices": [
+            "He was attending a wedding",
+            "He was giving it to Anton",
+            "He was leaving for Canada",
+            "He planned to sell it"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What part of the watch was damaged?",
+          "answer": "A gear",
+          "hint": "The supplier could not provide a replacement.",
+          "choices": [
+            "The glass",
+            "The case",
+            "The winding crown",
+            "A gear"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What image was engraved on the watch?",
+          "answer": "sailing boat",
+          "hint": "It appeared on the back of the silver pocket watch.",
+          "aliases": [
+            "sailing boat",
+            "sailboat",
+            "boat",
+            "ship",
+            "sailing ship"
+          ],
+          "exact": true
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Where did Elsie locate a matching component?",
+          "answer": "In another damaged watch",
+          "hint": "The old mechanism was in the back-room drawers.",
+          "choices": [
+            "On the workshop floor",
+            "In a supplier's catalog",
+            "Inside Frederick's wooden box",
+            "In another damaged watch"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What did Frederick give Elsie besides his payment?",
+          "answer": "Peppermint sweets",
+          "hint": "It was a small edible thank-you.",
+          "choices": [
+            "Peppermint sweets",
+            "A photograph",
+            "A silver coin",
+            "A notebook"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What color was Elsie's secondhand notebook?",
+          "answer": "red",
+          "hint": "She bought it with her first wages.",
+          "aliases": [
+            "red"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "s12",
+    "title": "The Quiet Floor",
+    "genre": "Comedy",
+    "minutes": 4,
+    "text": "Marta had never stayed in a hotel that advertised a dedicated quiet floor. She discovered the option while booking a weekend trip to Winfield and thought it sounded ideal. Her apartment building was undergoing repairs, and she had spent the previous week hearing the steady grinding of power tools. Two nights of uninterrupted sleep were all she wanted.\n\nThe hotel clerk, Devin, welcomed her with a small envelope containing a brass-colored room key card and a list of quiet-floor rules. Guests were asked to keep conversations low, silence electronic devices, and avoid banging doors. Marta read the list with admiration. She was assigned room 612 and took the elevator to the sixth floor.\n\nThe corridor smelled faintly of lavender. A little sign beside the elevator featured an illustration of a sleeping owl. Marta unpacked her suitcase, placed a paperback novel on the bedside table, and settled into a chair by the window. For twenty minutes, she enjoyed perfect tranquility.\n\nThen a muffled squeak came from across the hall. It happened twice, followed by a faint scratching sound. Marta stepped into the corridor and found a man kneeling in front of room 615. He wore a striped sweater and was trying to push a small rubber wedge beneath his door. He introduced himself as Russell and explained that he collected miniature model trains. Somewhere inside his room, one of his locomotives had rolled under the furniture and its tiny motor was still running.\n\nMarta offered to help locate it. Using the flashlight on her phone, she spotted a red locomotive lodged beneath the dresser. Russell retrieved it with a ruler and switched off its motor. He thanked her quietly. Marta returned to her room, pleased that the problem had been resolved without the need for a formal complaint.\n\nAt nine that evening, a different sound began: a soft musical chime at regular intervals. It seemed to come from room 609. Marta knocked politely. A woman named Fiona opened the door wearing a blue bathrobe and carrying a phone that was clearly not responsible for the noise. Fiona had come to Winfield for a cooking workshop and was using a travel timer to remind herself to check a bowl of rising bread dough. She immediately turned the timer off and laughed at the absurdity of having brought bread dough to a hotel.\n\nMarta decided to take a short walk before bed. Near the elevator, she encountered Devin, who was distributing complimentary herbal tea after several guests had mentioned the noises. Marta accepted a packet of chamomile and told him that she had helped resolve both disturbances. Devin confessed that the quiet floor was a relatively recent experiment, and that most reports of noise involved ordinary, surprisingly innocent activities.\n\nBack in her room, Marta made tea, opened her novel, and switched off her bedside lamp when she became sleepy. For several hours, everything was wonderfully still.\n\nAt precisely five in the morning, a loud and unfamiliar buzzing woke her. She sat up, furious, and reached for the telephone. Then she noticed the source: her own alarm clock, set before leaving home and forgotten inside her suitcase. Marta scrambled to turn it off. As she prepared to apologize to both neighbors at breakfast, she decided that silence was best treated as a shared project, not a service somebody else was responsible for providing.",
+    "quizzes": {
+      "1": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why did Marta book the quiet floor?",
+          "answer": "She wanted uninterrupted sleep",
+          "hint": "Her apartment building had been noisy.",
+          "choices": [
+            "She wanted a cheaper room",
+            "She was attending the cooking workshop",
+            "She wanted uninterrupted sleep",
+            "She was conducting a hotel inspection"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What animal appeared on the sign by the elevator?",
+          "answer": "A sleeping owl",
+          "hint": "It was a bird used as a symbol of quiet.",
+          "choices": [
+            "A dove",
+            "A sleeping cat",
+            "A fox",
+            "A sleeping owl"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What room number was Marta assigned?",
+          "answer": "612",
+          "hint": "It was on the sixth floor.",
+          "aliases": [
+            "612",
+            "room 612",
+            "six twelve",
+            "6 12"
+          ],
+          "exact": true
+        }
+      ],
+      "7": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "What caused the squeaking disturbance?",
+          "answer": "A miniature train",
+          "hint": "An item from Russell's collection had rolled out of reach.",
+          "choices": [
+            "A miniature train",
+            "A leaking pipe",
+            "A noisy door hinge",
+            "A suitcase wheel"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "Where had the locomotive become lodged?",
+          "answer": "Under the dresser",
+          "hint": "Marta used her phone's light to spot it.",
+          "choices": [
+            "Under the dresser",
+            "Under the bed",
+            "Behind a curtain",
+            "In the hallway"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "What tool did Russell use to retrieve it?",
+          "answer": "ruler",
+          "hint": "It was long and narrow and could reach beneath furniture.",
+          "aliases": [
+            "ruler",
+            "a ruler"
+          ],
+          "exact": false
+        }
+      ],
+      "30": [
+        {
+          "type": "choice",
+          "difficulty": "easy",
+          "prompt": "Why did Fiona have a repeating timer?",
+          "answer": "To check rising bread dough",
+          "hint": "She was attending a cooking workshop.",
+          "choices": [
+            "To wake a friend",
+            "To remember a train schedule",
+            "To take medication",
+            "To check rising bread dough"
+          ]
+        },
+        {
+          "type": "choice",
+          "difficulty": "medium",
+          "prompt": "What kind of tea did Marta accept?",
+          "answer": "Chamomile",
+          "hint": "Devin was giving out a soothing herbal tea.",
+          "choices": [
+            "Green tea",
+            "Peppermint",
+            "Ginger",
+            "Chamomile"
+          ]
+        },
+        {
+          "type": "typed",
+          "difficulty": "hard",
+          "prompt": "At what hour did Marta's own alarm wake her?",
+          "answer": "5",
+          "hint": "It was very early in the morning.",
+          "aliases": [
+            "5",
+            "five",
+            "5 am",
+            "5 a m",
+            "five am",
+            "5:00",
+            "5:00 am"
+          ],
+          "exact": true
+        }
+      ]
+    }
+  }
+]
+
